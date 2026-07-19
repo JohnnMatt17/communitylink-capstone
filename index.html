@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CommunityLink — Air Force Community Outreach and Student Resource Management System capstone project by Jonathan Mattox." />
+  <title>CommunityLink | IT Capstone Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="CommunityLink home">
+        <span class="brand-mark">CL</span>
+        <span>
+          <strong>CommunityLink</strong>
+          <small>Connect. Serve. Strengthen.</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#testing">Testing</a>
+        <a href="#future">Future</a>
+        <a class="nav-cta" href="#project">Project Details</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">University of the Cumberlands · ITSS-440 Capstone</p>
+          <h1>Technology that connects <span>service</span> with community needs.</h1>
+          <p class="hero-lead">
+            CommunityLink is a centralized web application designed to help Air Force volunteers,
+            schools, community organizations, and students coordinate events, request resources,
+            track participation, and communicate more efficiently.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">Explore the System</a>
+            <a class="btn btn-secondary" href="#project">View Project Summary</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>Project Lead</strong><span>Jonathan Mattox</span></div>
+            <div><strong>Project Type</strong><span>Web Application</span></div>
+            <div><strong>Year</strong><span>2026</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="CommunityLink dashboard preview">
+          <div class="dashboard-window">
+            <div class="window-bar">
+              <span></span><span></span><span></span>
+              <p>CommunityLink Dashboard</p>
+            </div>
+            <div class="dash-layout">
+              <aside class="dash-sidebar">
+                <div class="mini-logo">CL</div>
+                <div class="side-line active"></div>
+                <div class="side-line"></div>
+                <div class="side-line"></div>
+                <div class="side-line short"></div>
+              </aside>
+              <div class="dash-main">
+                <div class="dash-heading">
+                  <div>
+                    <small>Welcome back</small>
+                    <h3>Community Overview</h3>
+                  </div>
+                  <div class="avatar">JM</div>
+                </div>
+                <div class="stat-grid">
+                  <article><span>Upcoming Events</span><strong>12</strong><em>+3 this month</em></article>
+                  <article><span>Active Volunteers</span><strong>84</strong><em>92% engagement</em></article>
+                  <article><span>Open Requests</span><strong>17</strong><em>6 awaiting review</em></article>
+                </div>
+                <div class="chart-card">
+                  <div class="chart-title"><strong>Volunteer Participation</strong><span>Last 6 months</span></div>
+                  <div class="bars" aria-hidden="true">
+                    <i style="height:38%"></i><i style="height:52%"></i><i style="height:46%"></i>
+                    <i style="height:70%"></i><i style="height:62%"></i><i style="height:88%"></i>
+                  </div>
+                </div>
+                <div class="activity-card">
+                  <strong>Recent Activity</strong>
+                  <div><span class="dot green"></span><p>School supply request approved</p><time>Today</time></div>
+                  <div><span class="dot blue"></span><p>New volunteer registered</p><time>Yesterday</time></div>
+                  <div><span class="dot gold"></span><p>Community event scheduled</p><time>Jul 18</time></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card card-one"><strong>1,250+</strong><span>Service hours tracked</span></div>
+          <div class="floating-card card-two"><span class="status-dot"></span><strong>System operational</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Project values">
+      <div class="container trust-grid">
+        <span>Role-Based Access</span>
+        <span>Centralized Coordination</span>
+        <span>Responsive Design</span>
+        <span>Data-Driven Reporting</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Challenge</p>
+          <h2>Community service works better when information is organized.</h2>
+        </div>
+        <div class="body-copy reveal">
+          <p>
+            Volunteer programs often depend on emails, spreadsheets, paper forms, and separate
+            communication channels. This can make it difficult to match volunteers with opportunities,
+            track educational resources, confirm event participation, and produce accurate reports.
+          </p>
+          <p>
+            CommunityLink brings these activities into one secure, easy-to-use system. The platform
+            supports both standard users and administrators while creating a clear record of community
+            engagement and program impact.
+          </p>
+        </div>
+      </div>
+
+      <div class="container impact-grid">
+        <article class="impact-card reveal">
+          <span class="number">01</span>
+          <h3>Centralize</h3>
+          <p>Keep events, volunteer records, resource requests, and notifications in one location.</p>
+        </article>
+        <article class="impact-card reveal">
+          <span class="number">02</span>
+          <h3>Coordinate</h3>
+          <p>Connect military volunteers with schools and community organizations more efficiently.</p>
+        </article>
+        <article class="impact-card reveal">
+          <span class="number">03</span>
+          <h3>Measure</h3>
+          <p>Track participation, resources, approvals, and service outcomes through clear reports.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="center-heading reveal">
+          <p class="eyebrow">Core Capabilities</p>
+          <h2>Built for users, volunteers, and administrators.</h2>
+          <p>CommunityLink uses role-based functions so each person sees the tools needed for their responsibilities.</p>
+        </div>
+
+        <div class="feature-tabs reveal">
+          <div class="tab-buttons" role="tablist" aria-label="Feature groups">
+            <button class="tab-button active" role="tab" aria-selected="true" data-tab="user-panel">User Experience</button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="admin-panel">Administration</button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="system-panel">System Quality</button>
+          </div>
+
+          <div class="tab-panel active" id="user-panel" role="tabpanel">
+            <div class="feature-list">
+              <article><span>✓</span><div><h3>Secure Registration & Login</h3><p>Create an account, authenticate securely, and access a personalized dashboard.</p></div></article>
+              <article><span>✓</span><div><h3>Volunteer Opportunities</h3><p>Browse available opportunities and register for events that match interests and availability.</p></div></article>
+              <article><span>✓</span><div><h3>Resource Requests</h3><p>Submit educational or community resource requests and follow their approval status.</p></div></article>
+              <article><span>✓</span><div><h3>Participation History</h3><p>Review event registrations, volunteer hours, notifications, and previous activity.</p></div></article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="admin-panel" role="tabpanel">
+            <div class="feature-list">
+              <article><span>✓</span><div><h3>User & Role Management</h3><p>Manage user accounts, permissions, profiles, and access levels.</p></div></article>
+              <article><span>✓</span><div><h3>Event Management</h3><p>Create events, update details, manage registration, and assign volunteers.</p></div></article>
+              <article><span>✓</span><div><h3>Resource Inventory</h3><p>Track available supplies, approve requests, and maintain distribution records.</p></div></article>
+              <article><span>✓</span><div><h3>Reports & Analytics</h3><p>Generate summaries of participation, volunteer hours, requests, and community impact.</p></div></article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="system-panel" role="tabpanel">
+            <div class="feature-list">
+              <article><span>✓</span><div><h3>Input Validation</h3><p>Required fields and clear error messages improve data quality and user confidence.</p></div></article>
+              <article><span>✓</span><div><h3>Responsive Interface</h3><p>The interface is designed for desktop, tablet, and mobile browser use.</p></div></article>
+              <article><span>✓</span><div><h3>Database Integration</h3><p>Centralized records support reliable updates, retrieval, and reporting.</p></div></article>
+              <article><span>✓</span><div><h3>Reliable Navigation</h3><p>Consistent menus and dashboards make major tasks easy to locate and complete.</p></div></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-heading compact reveal">
+          <p class="eyebrow">How It Works</p>
+          <h2>A clear workflow from request to community impact.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span>1</span>
+            <div><h3>Create an Account</h3><p>A user registers, selects the appropriate role, and signs into a personalized dashboard.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span>2</span>
+            <div><h3>Find an Opportunity or Submit a Request</h3><p>Users browse events, register to volunteer, or submit a request for educational resources.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span>3</span>
+            <div><h3>Administrative Review</h3><p>Administrators review details, confirm availability, approve requests, and coordinate assignments.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span>4</span>
+            <div><h3>Track and Report</h3><p>The system records participation, resources, outcomes, and data for future reports.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="project">
+      <div class="container project-grid">
+        <div class="reveal">
+          <p class="eyebrow light">Project Documentation</p>
+          <h2>A practical capstone combining software engineering and community service.</h2>
+          <p>
+            The project demonstrates requirements analysis, interface design, role-based access,
+            database planning, validation, testing, documentation, and future system planning.
+          </p>
+          <div class="tech-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>MySQL</span>
+            <span>Responsive UI</span><span>Role-Based Access</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <dl>
+            <div><dt>Student</dt><dd>Jonathan Mattox</dd></div>
+            <div><dt>Institution</dt><dd>University of the Cumberlands</dd></div>
+            <div><dt>Course</dt><dd>ITSS-440-M01 Information Technology Capstone</dd></div>
+            <div><dt>Project</dt><dd>Application Development</dd></div>
+            <div><dt>Primary Audience</dt><dd>Air Force volunteers, schools, community organizations, students, and administrators</dd></div>
+            <div><dt>Objective</dt><dd>Improve volunteer coordination, resource distribution, event management, and reporting</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testing">
+      <div class="container">
+        <div class="split testing-intro">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Testing & Validation</p>
+            <h2>Designed to perform reliably across major user tasks.</h2>
+          </div>
+          <p class="body-copy reveal">
+            Functional testing focused on the activities users and administrators complete most often.
+            The goal was to verify that data is accepted correctly, navigation remains clear, and the
+            system responds appropriately to valid and invalid input.
+          </p>
+        </div>
+
+        <div class="test-grid">
+          <article class="test-card reveal"><span>Passed</span><h3>User Registration</h3><p>Required fields, account creation, and role selection.</p></article>
+          <article class="test-card reveal"><span>Passed</span><h3>Login & Validation</h3><p>Credential checks, error handling, and protected access.</p></article>
+          <article class="test-card reveal"><span>Passed</span><h3>Event Registration</h3><p>Opportunity selection, confirmation, and dashboard updates.</p></article>
+          <article class="test-card reveal"><span>Passed</span><h3>Resource Requests</h3><p>Request submission, status tracking, and administrative review.</p></article>
+          <article class="test-card reveal"><span>Passed</span><h3>Administrative Actions</h3><p>User, event, resource, and approval management.</p></article>
+          <article class="test-card reveal"><span>Passed</span><h3>Responsive Navigation</h3><p>Desktop and mobile browser compatibility.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="future">
+      <div class="container">
+        <div class="center-heading reveal">
+          <p class="eyebrow">Future Development</p>
+          <h2>Opportunities to expand the platform.</h2>
+        </div>
+        <div class="future-grid">
+          <article class="reveal"><span>01</span><h3>Mobile Application</h3><p>A dedicated mobile experience for volunteers and administrators.</p></article>
+          <article class="reveal"><span>02</span><h3>SMS Notifications</h3><p>Real-time reminders for events, assignments, and request updates.</p></article>
+          <article class="reveal"><span>03</span><h3>Calendar Integration</h3><p>Sync approved events with personal and organizational calendars.</p></article>
+          <article class="reveal"><span>04</span><h3>GIS Mapping</h3><p>Display volunteer opportunities and community needs by location.</p></article>
+          <article class="reveal"><span>05</span><h3>Analytics Dashboard</h3><p>Visualize service hours, resource trends, and program impact.</p></article>
+          <article class="reveal"><span>06</span><h3>Smart Matching</h3><p>Recommend opportunities based on skills, interests, and availability.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section references">
+      <div class="container">
+        <div class="section-heading compact reveal">
+          <p class="eyebrow">Academic Foundation</p>
+          <h2>Selected references</h2>
+        </div>
+        <div class="reference-list reveal">
+          <p>Pressman, R. S., & Maxim, B. R. (2020). <em>Software engineering: A practitioner’s approach</em> (9th ed.). McGraw-Hill.</p>
+          <p>Sommerville, I. (2016). <em>Software engineering</em> (10th ed.). Pearson.</p>
+          <p>Mozilla Developer Network. (2024). <em>HTML, CSS, and JavaScript documentation</em>.</p>
+          <p>Oracle. (2024). <em>MySQL documentation</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-card reveal">
+        <div>
+          <p class="eyebrow light">CommunityLink</p>
+          <h2>Connecting people, resources, and opportunities.</h2>
+        </div>
+        <a class="btn btn-light" href="#top">Back to Top</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">CL</span>
+          <span><strong>CommunityLink</strong><small>IT Capstone Project</small></span>
+        </a>
+      </div>
+      <p>Created by Jonathan Mattox · University of the Cumberlands · 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
